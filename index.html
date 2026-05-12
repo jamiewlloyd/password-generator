@@ -3,10 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
     <title>Password Generator</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div id="main-window">
+      <h1>Generate a<br /><span class="green-text">random password</span></h1>
+      <p class="strap-line">Never use an insecure password again.</p>
+      <button id="generate">Generate passwords</button>
+      <div id="divider"></div>
+      <div id="password-fields">
+        <div id="password1" class="password">eg!xWij@veiPUwK</div>
+        <div id="password2" class="password"></div>
+      </div>
+    </div>
     <script src="script.js"></script>
   </body>
 </html>

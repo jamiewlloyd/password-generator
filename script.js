@@ -98,7 +98,7 @@ let passwordOne = "";
 let passwordTwo = "";
 
 generateButton.addEventListener("click", () => {
-  for (let i = 0; i <= 15; i++) {
+  for (let i = 0; i < 15; i++) {
     let randomIndexOne = Math.floor(Math.random() * characters.length);
     let randomIndexTwo = Math.floor(Math.random() * characters.length);
     passwordOne += characters[randomIndexOne];
